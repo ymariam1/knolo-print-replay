@@ -1,0 +1,19 @@
+{
+  "name": "knolo-print-replay",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Replay an ambiguous print submission with a pinned runbook and verified Knolo receipts.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/press.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4"
+  }
+}
